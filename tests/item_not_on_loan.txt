@@ -1,0 +1,2 @@
+ADD_BOOK|B1|Java|Author
+RETURN|B1

@@ -1,0 +1,3 @@
+ADD_BOOK|B1|Java|Author
+BORROW|S9|B1
+LOANS|S9
